@@ -1,0 +1,6 @@
+{
+  "name": "VendorBridge",
+  "description": "Procurement & Vendor Management Portal with dashboard, vendor management, RFQ wizard, quotation comparison, approvals, and PO/Invoice views.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
